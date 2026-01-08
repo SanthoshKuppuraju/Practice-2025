@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Java Script</title>
+  </head>
+  <body>
+    <h1>Hi welcome to the javascript</h1>
+  </body>
+
+  <script>
+    console.log("Hello Santhosh");
+
+    var a = 10;
+    console.log(a);
+
+    // Simple task
+
+    let name = "Santhosh";
+    const place = "Bangalore";
+    var age = 21;
+    console.log(name, place, age);
+
+    // Data types
+
+    var teacher = "Jancy";
+
+    var trainer = new String("Prakash");
+
+    console.log(typeof teacher);
+
+    // Operations
+    const num1 = 5;
+    const num2 = 20;
+
+    console.log(num1 * num2);
+    console.log(num1 + num2);
+    console.log(num2 / num1);
+
+    console.log(num1 == num2);
+
+    console.log(num2 < num1);
+
+    console.log(
+      num1 == num2 ? "Yeah its correct" : "Second condition is correct"
+    );
+
+    // Statmensts
+
+    // 1 . if statement
+
+    const vage = 20;
+
+    let ageM = 18;
+
+    if (vage > ageM) {
+      console.log("Your are applicable ");
+
+      // 2. if else
+
+      const agen = 20;
+
+      if (agen > ageM) {
+        console.log("Eligible");
+      } else {
+        console.log("Not eligible");
+      }
+    }
+
+    // 3. else if
+
+    const mark = 50;
+
+    if (mark >= 90) {
+      console.log("A Class");
+    } else if (mark >= 80) {
+      console.log("B class");
+    } else if (mark >= 70) {
+      console.log("C class");
+    } else if (mark <= 69) {
+      console.log("D class");
+    }
+
+    // 4. Switch case
+
+    let color = "Orange";
+
+    switch (color) {
+      case "Orange":
+        console.log("be alrert");
+
+        break;
+
+      case "Red":
+        console.log("Please stop");
+
+        break;
+
+      default:
+        console.log("See tha poilce Action");
+
+        break;
+    }
+
+    // Loops concept
+
+    // 1. for loop
+
+    for (let i = 0; i <= 5; i++) {
+      console.log(i);
+    }
+
+    // 2. while Loop
+
+    let j = 2;
+
+    while (j <= 3) {
+      console.log(j);
+      j++;
+    }
+
+    // 3. for of loop
+
+    let fruits = ["Apple", "Banana", "Orange"];
+
+    for (const iop of fruits) {
+      console.log(iop);
+    }
+
+    // 4. For in loop
+    let user = { name: "Santhosh", age: 21 };
+
+    for (let key in user) {
+      console.log(key, user[key]);
+    }
+
+    for (const key in user) {
+      console.log(key);
+    }
+    // 5. Break
+
+    // for (let height = 1; height <= 5; height++) {
+    //   if (height === 3) break;
+
+    //   console.log(height);
+    // }
+
+    for (let i = 0; i <= 5; i++) {
+      if (i >= 3) break;
+      console.log(i);
+    }
+  </script>
+</html>

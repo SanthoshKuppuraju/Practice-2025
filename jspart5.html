@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Js Part 5</title>
+    <style>
+      #content {
+        width: 300px;
+        height: 500px;
+        margin: 50px auto;
+        text-align: center;
+        border: 2px solid black;
+        padding: 20px;
+        box-shadow: 5px 10px #888888;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- JavaScript Part 5 -->
+
+    <div id="content">
+      <h1>From validation</h1>
+
+      <form id="form">
+        <label for="username">Enter Your user name</label><br />
+        <input
+          type="text"
+          id="username"
+          name="username"
+          placeholder="eg:san1409"
+        />
+        <br /><br />
+        <p id="error"></p>
+        <label for="email">Enter the email id</label><br />
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="eg: example@gmail.com"
+        />
+        <p id="error1"></p>
+        <br /><br />
+        <button id="button" type="submit">Submit</button>
+      </form>
+    </div>
+
+    <script src="jspart5.js"></script>
+  </body>
+</html>
